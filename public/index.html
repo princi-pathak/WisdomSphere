@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pallavi Wisdom Sphere | Premium Study Library</title>
+    <meta name="description" content="Pallavi Wisdom Sphere - Your premium study sanctuary with world-class amenities. Silent environment, high-speed WiFi, AC cooling, RO water & more at just Rs 50/day.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="loader-icon">
+                    <svg viewBox="0 0 100 100" width="80" height="80">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="#c9a227" stroke-width="2" stroke-dasharray="283" stroke-dashoffset="283" class="loader-circle"/>
+                    </svg>
+                    <span class="loader-book">&#128218;</span>
+                </span>
+            </div>
+            <h2 class="loader-title">Pallavi Wisdom Sphere</h2>
+            <p class="loader-text">Loading your study sanctuary...</p>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor Effect -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">
+                    <svg width="40" height="40" viewBox="0 0 40 40">
+                        <rect x="5" y="8" width="30" height="24" rx="2" fill="none" stroke="#c9a227" stroke-width="2"/>
+                        <line x1="20" y1="8" x2="20" y2="32" stroke="#c9a227" stroke-width="2"/>
+                        <path d="M8 14 L17 14" stroke="#c9a227" stroke-width="1.5"/>
+                        <path d="M8 18 L17 18" stroke="#c9a227" stroke-width="1.5"/>
+                        <path d="M8 22 L17 22" stroke="#c9a227" stroke-width="1.5"/>
+                        <path d="M23 14 L32 14" stroke="#c9a227" stroke-width="1.5"/>
+                        <path d="M23 18 L32 18" stroke="#c9a227" stroke-width="1.5"/>
+                        <path d="M23 22 L32 22" stroke="#c9a227" stroke-width="1.5"/>
+                    </svg>
+                </span>
+                <span class="logo-text">Pallavi <span class="logo-accent">Wisdom Sphere</span></span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="#contact" class="nav-cta">
+                <span>Book Your Seat</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#pricing" class="mobile-link">Pricing</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#contact" class="mobile-cta">Book Your Seat</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-image" style="background-image: url('images/hero-bg.jpg');"></div>
+        <div class="hero-bg-overlay"></div>
+        
+        <!-- Animated Particles -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge animate-item">
+                <span class="badge-dot"></span>
+                <span class="badge-text">Premium Study Space in Babhnan</span>
+            </div>
+            
+            <h1 class="hero-title animate-item">
+                <span class="title-line">Where Knowledge</span>
+                <span class="title-accent">
+                    <span class="accent-word" data-text="Meets">Meets</span>
+                    <span class="accent-word" data-text="Tranquility">Tranquility</span>
+                </span>
+            </h1>
+            
+            <p class="hero-subtitle animate-item">
+                Experience the perfect study environment at Pallavi Wisdom Sphere. 
+                A sanctuary designed for focused learning, equipped with premium amenities 
+                to elevate your academic journey.
+            </p>
+            
+            <div class="hero-cta animate-item">
+                <a href="#contact" class="btn-primary">
+                    <span>Start Your Journey</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#gallery" class="btn-secondary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polygon points="10 8 16 12 10 16 10 8"/>
+                    </svg>
+                    <span>Virtual Tour</span>
+                </a>
+            </div>
+            
+            <div class="hero-stats animate-item">
+                <div class="stat">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-plus">+</span>
+                    <span class="stat-label">Happy Students</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="50">0</span>
+                    <span class="stat-plus">+</span>
+                    <span class="stat-label">Seats Available</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </span>
+                    <span class="stat-label">24/7 Support</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Side Visual -->
+        <div class="hero-visual">
+            <div class="visual-card card-1">
+                <div class="visual-card-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 8v4l3 3"/>
+                    </svg>
+                </div>
+                <span>Silence Zone</span>
+            </div>
+            <div class="visual-card card-2">
+                <div class="visual-card-icon success">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                        <polyline points="22 4 12 14.01 9 11.01"/>
+                    </svg>
+                </div>
+                <span>Top Rated</span>
+            </div>
+            <div class="visual-card card-3">
+                <div class="visual-card-icon premium">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                    </svg>
+                </div>
+                <span>Premium</span>
+            </div>
+            <div class="visual-price-tag">
+                <span class="price-label">Starting at</span>
+                <span class="price-value">Rs 50<small>/day</small></span>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">A Space Crafted for <span class="highlight">Excellence</span></h2>
+                    <p class="about-text">
+                        Pallavi Wisdom Sphere is more than just a library - it is a premium study sanctuary 
+                        where ambition meets opportunity. Founded by <strong>Mayank</strong>, we understand that the right environment plays a 
+                        crucial role in academic success.
+                    </p>
+                    <p class="about-text">
+                        Located near <strong>Acharya Narendra Dev PG College, Babhnan, Basti</strong>, our state-of-the-art facility is designed to provide you with everything you need 
+                        for focused, productive study sessions. From comfortable seating to modern amenities, 
+                        we have created the perfect atmosphere for learning.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                            </div>
+                            <span>Distraction-Free Environment</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                            </div>
+                            <span>Modern Infrastructure</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                            </div>
+                            <span>Student-Centric Approach</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="about-cta">
+                        <span>Visit Us Today</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <div class="about-image">
+                            <img src="images/about.jpg" alt="Pallavi Wisdom Sphere Study Hall" loading="lazy">
+                        </div>
+                        <div class="experience-badge">
+                            <span class="exp-number">5+</span>
+                            <span class="exp-text">Years of Excellence</span>
+                        </div>
+                        <div class="about-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">Premium Amenities for <span class="highlight">Focused Learning</span></h2>
+                <p class="section-subtitle">Everything you need for an exceptional study experience, all under one roof</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                            <line x1="1" y1="1" x2="23" y2="23"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Complete Silence</h3>
+                    <p class="service-desc">
+                        Experience pin-drop silence for maximum concentration. 
+                        Our strict no-noise policy ensures undisturbed study hours.
+                    </p>
+                    <div class="service-badge">Essential</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                            <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+                            <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                            <circle cx="12" cy="20" r="1"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">High-Speed WiFi</h3>
+                    <p class="service-desc">
+                        Blazing fast internet for seamless online research, 
+                        video lectures, and cloud access.
+                    </p>
+                    <div class="service-badge">100 Mbps</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">AC Cooling</h3>
+                    <p class="service-desc">
+                        Climate-controlled environment maintained at the perfect 
+                        temperature for comfortable studying all year round.
+                    </p>
+                    <div class="service-badge">24C</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2l.642 1.506a9 9 0 0 0 4.852 4.852L19 9l-1.506.642a9 9 0 0 0-4.852 4.852L12 16l-.642-1.506a9 9 0 0 0-4.852-4.852L5 9l1.506-.642a9 9 0 0 0 4.852-4.852L12 2z"/>
+                            <path d="M5 19v3M3 21h4M19 19v3M17 21h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Clean Environment</h3>
+                    <p class="service-desc">
+                        Spotless, sanitized spaces with regular cleaning schedules 
+                        for a hygienic study atmosphere.
+                    </p>
+                    <div class="service-badge">Hygienic</div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">RO Purified Water</h3>
+                    <p class="service-desc">
+                        Stay hydrated with pure, RO-filtered drinking water 
+                        available 24/7 at multiple stations.
+                    </p>
+                    <div class="service-badge">Pure</div>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Power Backup</h3>
+                    <p class="service-desc">
+                        Uninterrupted power supply with instant backup generator 
+                        so your study never stops.
+                    </p>
+                    <div class="service-badge">24/7</div>
+                    <div class="new-tag">NEW</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Simple Pricing</span>
+                <h2 class="section-title">Affordable Excellence <span class="highlight">For Everyone</span></h2>
+                <p class="section-subtitle">Premium study experience at an unbeatable price</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <span class="pricing-tag">Daily Pass</span>
+                        <div class="pricing-price">
+                            <span class="currency">Rs</span>
+                            <span class="amount">50</span>
+                            <span class="period">/day</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Full Day Access (8 AM - 10 PM)
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            All Premium Amenities
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            High-Speed WiFi
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            AC & RO Water
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Power Backup
+                        </li>
+                    </ul>
+                    <a href="#contact" class="pricing-btn">Get Started</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <span class="pricing-tag">Monthly Pass</span>
+                        <div class="pricing-price">
+                            <span class="currency">Rs</span>
+                            <span class="amount">1000</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <div class="savings">Flexible Hours</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            According to Your Hours
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Reserved Seat Priority
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            All Premium Amenities
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Locker Facility
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Study Material Storage
+                        </li>
+                    </ul>
+                    <a href="#contact" class="pricing-btn primary">Get Started</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <span class="pricing-tag">Quarterly Pass</span>
+                        <div class="pricing-price">
+                            <span class="currency">Rs</span>
+                            <span class="amount">2500</span>
+                            <span class="period">/3 months</span>
+                        </div>
+                        <div class="savings">Best Value</div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Everything in Monthly
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Dedicated Desk Space
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Extended Hours Access
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Priority Support
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            Complimentary Tea/Coffee
+                        </li>
+                    </ul>
+                    <a href="#contact" class="pricing-btn">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Space</span>
+                <h2 class="section-title">Take a Virtual Tour of <span class="highlight">Wisdom Sphere</span></h2>
+                <p class="section-subtitle">See where your success story begins</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large" data-index="0">
+                    <img src="images/gallery-1.jpg" alt="Main Study Hall at Pallavi Wisdom Sphere" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">Main Study Hall</span>
+                        <span class="gallery-icon-zoom">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                                <line x1="11" y1="8" x2="11" y2="14"/>
+                                <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="1">
+                    <img src="images/gallery-2.jpg" alt="Individual Study Cabins" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">Individual Cabins</span>
+                        <span class="gallery-icon-zoom">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                                <line x1="11" y1="8" x2="11" y2="14"/>
+                                <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="2">
+                    <img src="images/gallery-3.jpg" alt="Discussion Room" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">Discussion Room</span>
+                        <span class="gallery-icon-zoom">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                                <line x1="11" y1="8" x2="11" y2="14"/>
+                                <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-index="3">
+                    <img src="images/gallery-4.jpg" alt="Reading Corner" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">Reading Corner</span>
+                        <span class="gallery-icon-zoom">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                                <line x1="11" y1="8" x2="11" y2="14"/>
+                                <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+                <div class="gallery-item wide" data-index="4">
+                    <img src="images/gallery-5.jpg" alt="Refreshment Zone" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">Refreshment Zone</span>
+                        <span class="gallery-icon-zoom">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                                <line x1="11" y1="8" x2="11" y2="14"/>
+                                <line x1="8" y1="11" x2="14" y2="11"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </button>
+        <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"/>
+            </svg>
+        </button>
+        <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"/>
+            </svg>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg" class="lightbox-img">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our <span class="highlight">Students Say</span></h2>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">"</div>
+                            <p>Pallavi Wisdom Sphere transformed my study routine. The silent environment and AC comfort helped me crack my UPSC prelims!</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">R</div>
+                            <div class="author-info">
+                                <span class="author-name">Rahul Sharma</span>
+                                <span class="author-role">UPSC Aspirant</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">"</div>
+                            <p>Best library in Babhnan! The WiFi is super fast and the atmosphere is perfect for long study sessions. Highly recommended!</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">P</div>
+                            <div class="author-info">
+                                <span class="author-name">Priya Patel</span>
+                                <span class="author-role">CA Student</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">"</div>
+                            <p>At just Rs 50 per day, this is incredible value. Clean space, great amenities, and a peaceful environment. Cannot ask for more!</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">A</div>
+                            <div class="author-info">
+                                <span class="author-name">Amit Kumar</span>
+                                <span class="author-role">Engineering Student</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="nav-btn prev" id="prevBtn" aria-label="Previous testimonial">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="testimonial-dots" id="testimonialDots"></div>
+                    <button class="nav-btn next" id="nextBtn" aria-label="Next testimonial">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Ready to Start Your <span class="highlight">Learning Journey?</span></h2>
+                    <p class="contact-text">
+                        Visit us today or reach out to book your seat. We are here to help you achieve your academic goals.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="contact-item-content">
+                                <span class="contact-label">Location</span>
+                                <span class="contact-value">Near Acharya Narendra Dev PG College, Babhnan, Basti</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-item-content">
+                                <span class="contact-label">Phone</span>
+                                <span class="contact-value">+91 7408302760 | 8795390387</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                            </div>
+                            <div class="contact-item-content">
+                                <span class="contact-label">Hours</span>
+                                <span class="contact-value">Open Daily: 8:00 AM - 10:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://wa.me/917408302760" class="social-link whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                        </a>
+                        <a href="tel:+917408302760" class="social-link phone" aria-label="Call Us">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link instagram" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link facebook" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3 class="form-title">Book Your Seat Today</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required placeholder=" ">
+                            <label for="name">Full Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" required placeholder=" ">
+                            <label for="phone">Phone Number</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="plan" name="plan" required>
+                                <option value="" disabled selected>Select a plan</option>
+                                <option value="daily">Daily Pass - Rs 50</option>
+                                <option value="monthly">Monthly Pass - Rs 1000</option>
+                                <option value="quarterly">Quarterly Pass - Rs 2500</option>
+                            </select>
+                            <label for="plan">Choose Plan</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder=" "></textarea>
+                            <label for="message">Message (Optional)</label>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span>Submit Booking</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40">
+                            <rect x="5" y="8" width="30" height="24" rx="2" fill="none" stroke="#c9a227" stroke-width="2"/>
+                            <line x1="20" y1="8" x2="20" y2="32" stroke="#c9a227" stroke-width="2"/>
+                            <path d="M8 14 L17 14" stroke="#c9a227" stroke-width="1.5"/>
+                            <path d="M8 18 L17 18" stroke="#c9a227" stroke-width="1.5"/>
+                            <path d="M8 22 L17 22" stroke="#c9a227" stroke-width="1.5"/>
+                            <path d="M23 14 L32 14" stroke="#c9a227" stroke-width="1.5"/>
+                            <path d="M23 18 L32 18" stroke="#c9a227" stroke-width="1.5"/>
+                            <path d="M23 22 L32 22" stroke="#c9a227" stroke-width="1.5"/>
+                        </svg>
+                        <span>Pallavi Wisdom Sphere</span>
+                    </a>
+                    <p class="footer-desc">
+                        Your premium study sanctuary designed for academic excellence. 
+                        Where focused minds achieve extraordinary results.<br>
+                        <strong>Founded by Mayank</strong>
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#services">Services</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="#services">Silent Study Zone</a>
+                    <a href="#services">High-Speed WiFi</a>
+                    <a href="#services">AC Environment</a>
+                    <a href="#services">RO Water</a>
+                    <a href="#services">Power Backup</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <a href="tel:+917408302760">+91 7408302760</a>
+                    <a href="tel:+918795390387">+91 8795390387</a>
+                    <p class="footer-address">Near Acharya Narendra Dev PG College, Babhnan, Basti</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pallavi Wisdom Sphere. All rights reserved. | Owner: Mayank</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                    <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+            </div>
+            <h3>Booking Submitted!</h3>
+            <p>Thank you for your interest in Pallavi Wisdom Sphere. We will contact you shortly to confirm your booking.</p>
+            <button class="modal-btn" id="closeModal">Got it!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
